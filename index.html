@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개인 포트폴리오 | [봉선표]</title>
+    <!-- Tailwind CSS (스타일링을 위해 사용) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Inter 폰트) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome (아이콘) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#4F46E5', // 메인 컬러 (Indigo)
+                        secondary: '#10B981' // 보조 컬러 (Emerald)
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 커스텀 애니메이션 효과 */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-bold text-xl tracking-tight text-primary">
+                    <!-- [수정] 좌측 상단 로고 텍스트 -->
+                    MyPortfolio.
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-primary transition">홈</a>
+                    <a href="#about" class="text-gray-600 hover:text-primary transition">소개</a>
+                    <a href="#education" class="text-gray-600 hover:text-primary transition">학력</a>
+                    <a href="#interests" class="text-gray-600 hover:text-primary transition">관심분야</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary transition">연락처</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 md:pt-48 md:pb-32 flex items-center min-h-screen">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between w-full">
+            <div class="md:w-1/2 text-center md:text-left mb-12 md:mb-0 fade-in-up">
+                <h2 class="text-sm font-semibold text-primary tracking-wide uppercase mb-2">
+                    <!-- [수정] 본인을 나타내는 짧은 수식어 -->
+                    안녕하세요! 끊임없이 성장하는
+                </h2>
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                    <!-- [수정] 본인 이름 -->
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">봉선표</span> 입니다
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg mx-auto md:mx-0">
+                    <!-- [수정] 간단한 자기소개 문구 -->
+                    세상의 문제를 기술과 아이디어로 해결하는 것에 관심이 많습니다. 새로운 것을 배우고 도전하는 것을 즐깁니다.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <!-- [수정] 버튼 링크 및 텍스트 -->
+                    <a href="#contact" class="bg-primary hover:bg-indigo-700 text-white font-medium py-3 px-6 rounded-full transition shadow-lg hover:shadow-xl">
+                        연락하기
+                    </a>
+                    <a href="#about" class="bg-white hover:bg-gray-50 text-gray-800 font-medium py-3 px-6 rounded-full border border-gray-200 transition shadow-sm hover:shadow-md">
+                        더 알아보기
+                    </a>
+                </div>
+            </div>
+            
+            <div class="md:w-5/12 flex justify-center fade-in-up delay-200">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-full blur-2xl opacity-20 animate-pulse"></div>
+                    <!-- [수정] 프로필 이미지 URL 변경 -->
+                    <img src="https://placehold.co/400x400/4F46E5/ffffff?text=Profile+Image" alt="프로필 이미지" class="relative z-10 rounded-full w-full h-full object-cover border-4 border-white shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
+                <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-8 md:p-12 shadow-sm fade-in-up delay-100 text-lg text-gray-700 leading-relaxed">
+                <!-- [수정] 상세한 자기소개 작성 -->
+                <p class="mb-4">
+                    반갑습니다! 저는 현재 다양한 웹 기술과 데이터 분석에 푹 빠져있는 학생입니다. 어떤 문제가 주어졌을 때 다양한 관점에서 해결책을 모색하고, 그것을 실제 결과물로 만들어내는 과정에서 큰 보람을 느낍니다.
+                </p>
+                <p>
+                    저의 목표는 단순히 기술을 사용하는 것을 넘어, 사람들에게 실질적인 가치와 편리함을 제공하는 서비스를 기획하고 개발하는 것입니다. 소통과 협업을 중요하게 생각하며, 팀 프로젝트에서 시너지를 내는 것을 좋아합니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Education</h2>
+                <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600">저의 학업 및 교육 과정입니다.</p>
+            </div>
+
+            <div class="relative border-l border-gray-200 ml-3 md:ml-0 fade-in-up delay-100">
+                
+                <!-- 학력 항목 1 -->
+                <div class="mb-10 ml-6">
+                    <span class="absolute flex items-center justify-center w-6 h-6 bg-primary rounded-full -left-3 ring-8 ring-gray-50">
+                        <i class="fas fa-graduation-cap text-white text-xs"></i>
+                    </span>
+                    <h3 class="flex items-center mb-1 text-lg font-semibold text-gray-900">
+                        <!-- [수정] 대학교/학교명 및 전공 -->
+                        동양미래대학교 컴퓨터소프트웨어학과
+                        <span class="bg-blue-100 text-blue-800 text-sm font-medium mr-2 px-2.5 py-0.5 rounded ml-3">재학중</span>
+                    </h3>
+                    <!-- [수정] 재학 기간 -->
+                    <time class="block mb-2 text-sm font-normal leading-none text-gray-400">2021.03 - 현재</time>
+                    <!-- [수정] 학력에 대한 상세 설명 -->
+                    <p class="mb-4 text-base font-normal text-gray-500">
+                        자료구조, 알고리즘, 웹 프로그래밍 등 소프트웨어 개발의 기초를 탄탄히 다지고 있습니다. 학과 내 개발 동아리 '코딩클럽'에서 활동하며 다수의 팀 프로젝트를 경험했습니다.
+                    </p>
+                </div>
+
+                <!-- 학력 항목 2 -->
+                <div class="mb-10 ml-6">
+                    <span class="absolute flex items-center justify-center w-6 h-6 bg-gray-200 rounded-full -left-3 ring-8 ring-gray-50">
+                        <i class="fas fa-school text-gray-500 text-xs"></i>
+                    </span>
+                    <h3 class="mb-1 text-lg font-semibold text-gray-900">
+                        <!-- [수정] 고등학교명 -->
+                        제주고등학교
+                    </h3>
+                    <time class="block mb-2 text-sm font-normal leading-none text-gray-400">2018.03 - 2021.02</time>
+                    <p class="text-base font-normal text-gray-500">이과 계열 졸업. 수학과 과학 과목에 흥미를 가져 IT 분야로 진로를 결정하는 계기가 되었습니다.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="interests" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Interests & Skills</h2>
+                <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 fade-in-up delay-200">
+                
+                <!-- 관심분야 1 -->
+                <div class="bg-gray-50 rounded-xl p-6 hover:shadow-md transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                    <div class="w-12 h-12 bg-indigo-100 text-primary rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <!-- [수정] 관심분야 제목 -->
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">프론트엔드 개발</h3>
+                    <!-- [수정] 관심분야 설명 -->
+                    <p class="text-gray-600">HTML, CSS, JavaScript를 활용하여 사용자 친화적인 웹 인터페이스를 구현하는 것에 관심이 많습니다. 최근에는 React.js를 공부하고 있습니다.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-700">HTML/CSS</span>
+                        <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-700">JavaScript</span>
+                        <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-700">React</span>
+                    </div>
+                </div>
+
+                <!-- 관심분야 2 -->
+                <div class="bg-gray-50 rounded-xl p-6 hover:shadow-md transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                    <div class="w-12 h-12 bg-emerald-100 text-secondary rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <!-- [수정] 관심분야 제목 -->
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">데이터 분석</h3>
+                    <!-- [수정] 관심분야 설명 -->
+                    <p class="text-gray-600">수집된 데이터를 통해 유의미한 인사이트를 도출하는 과정을 즐깁니다. Python과 다양한 데이터 라이브러리를 활용할 수 있습니다.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-700">Python</span>
+                        <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-700">Pandas</span>
+                    </div>
+                </div>
+
+                <!-- 관심분야 3 -->
+                <div class="bg-gray-50 rounded-xl p-6 hover:shadow-md transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                    <div class="w-12 h-12 bg-pink-100 text-pink-600 rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <!-- [수정] 관심분야 제목 -->
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">UI/UX 디자인</h3>
+                    <!-- [수정] 관심분야 설명 -->
+                    <p class="text-gray-600">아름다우면서도 사용하기 편리한 디자인을 고민합니다. 사용자 경험을 개선하기 위한 다양한 시도와 스터디를 진행 중입니다.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-700">Figma</span>
+                        <span class="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-700">User Research</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+            <p class="text-gray-400 mb-10 max-w-2xl mx-auto">
+                새로운 프로젝트 제안, 협업, 혹은 단순한 커피 챗도 환영합니다! 언제든지 편하게 연락주세요.
+            </p>
+            
+            <div class="flex justify-center space-x-6 mb-12">
+                <!-- [수정] 본인의 이메일 및 SNS 주소로 변경 -->
+                <a href="mailto:your.email@example.com" class="w-12 h-12 bg-gray-800 hover:bg-primary flex items-center justify-center rounded-full transition duration-300">
+                    <i class="fas fa-envelope text-xl"></i>
+                </a>
+                <a href="https://github.com/yourusername" target="_blank" class="w-12 h-12 bg-gray-800 hover:bg-gray-600 flex items-center justify-center rounded-full transition duration-300">
+                    <i class="fab fa-github text-xl"></i>
+                </a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" class="w-12 h-12 bg-gray-800 hover:bg-blue-600 flex items-center justify-center rounded-full transition duration-300">
+                    <i class="fab fa-linkedin-in text-xl"></i>
+                </a>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2024 봉선표. All rights reserved.</p>
+                <p class="mt-2 md:mt-0">Designed & Built with ❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // 화면에 요소가 나타날 때 애니메이션을 트리거하는 간단한 Intersection Observer
+        document.addEventListener("DOMContentLoaded", function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            // 모든 fade-in-up 요소의 애니메이션을 일시 정지 상태로 시작
+            document.querySelectorAll('.fade-in-up').forEach(el => {
+                el.style.animationPlayState = 'paused';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
